@@ -1,0 +1,127 @@
+
+# Hindi Speech Disfluency Dataset Processing Report
+
+## Overview
+- **Processing Date**: 2025-09-28 21:30:43
+- **Total Disfluency Clips**: 4749
+- **Total Duration**: 41145.12 seconds (685.75 minutes)
+- **Recordings Processed**: 104
+
+## Disfluency Type Distribution
+- **filled_pause**: 2913 clips (61.3%)
+- **false_start**: 1409 clips (29.7%)
+- **repetition**: 312 clips (6.6%)
+- **prolongation**: 115 clips (2.4%)
+
+## Detection Statistics
+- **Filled Pauses**: 2913
+- **Repetitions**: 312 
+- **False Starts**: 1409
+- **Prolongations**: 115
+- **Self-Corrections**: 0
+
+## Processing Log
+- downloads\audio\1020918.wav: 23 segments → 48 clips
+- downloads\audio\1021370.wav: 48 segments → 137 clips
+- downloads\audio\238079.wav: 7 segments → 12 clips
+- downloads\audio\238123.wav: 15 segments → 45 clips
+- downloads\audio\239492.wav: 10 segments → 35 clips
+- downloads\audio\240907.wav: 11 segments → 42 clips
+- downloads\audio\240909.wav: 16 segments → 20 clips
+- downloads\audio\240994.wav: 12 segments → 24 clips
+- downloads\audio\241695.wav: 6 segments → 11 clips
+- downloads\audio\243702.wav: 4 segments → 7 clips
+- downloads\audio\253253.wav: 15 segments → 28 clips
+- downloads\audio\254219.wav: 19 segments → 34 clips
+- downloads\audio\255349.wav: 12 segments → 26 clips
+- downloads\audio\255381.wav: 6 segments → 13 clips
+- downloads\audio\269383.wav: 14 segments → 79 clips
+- downloads\audio\269794.wav: 22 segments → 81 clips
+- downloads\audio\269907.wav: 32 segments → 66 clips
+- downloads\audio\270037.wav: 29 segments → 84 clips
+- downloads\audio\270150.wav: 5 segments → 8 clips
+- downloads\audio\270153.wav: 24 segments → 51 clips
+- downloads\audio\270291.wav: 17 segments → 39 clips
+- downloads\audio\270296.wav: 6 segments → 13 clips
+- downloads\audio\272241.wav: 26 segments → 49 clips
+- downloads\audio\282447.wav: 35 segments → 65 clips
+- downloads\audio\301057.wav: 12 segments → 27 clips
+- downloads\audio\301080.wav: 5 segments → 5 clips
+- downloads\audio\302503.wav: 12 segments → 36 clips
+- downloads\audio\302506.wav: 14 segments → 23 clips
+- downloads\audio\305308.wav: 20 segments → 29 clips
+- downloads\audio\305347.wav: 39 segments → 108 clips
+- downloads\audio\319105.wav: 17 segments → 29 clips
+- downloads\audio\319126.wav: 19 segments → 77 clips
+- downloads\audio\319431.wav: 25 segments → 53 clips
+- downloads\audio\330457.wav: 40 segments → 79 clips
+- downloads\audio\350297.wav: 11 segments → 41 clips
+- downloads\audio\350347.wav: 19 segments → 46 clips
+- downloads\audio\350606.wav: 11 segments → 43 clips
+- downloads\audio\351501.wav: 11 segments → 15 clips
+- downloads\audio\365033.wav: 13 segments → 24 clips
+- downloads\audio\365059.wav: 16 segments → 40 clips
+- downloads\audio\366972.wav: 17 segments → 75 clips
+- downloads\audio\367249.wav: 8 segments → 11 clips
+- downloads\audio\400490.wav: 11 segments → 23 clips
+- downloads\audio\400503.wav: 21 segments → 34 clips
+- downloads\audio\443952.wav: 6 segments → 17 clips
+- downloads\audio\444282.wav: 17 segments → 38 clips
+- downloads\audio\475356.wav: 4 segments → 15 clips
+- downloads\audio\475392.wav: 17 segments → 29 clips
+- downloads\audio\489638.wav: 23 segments → 68 clips
+- downloads\audio\489675.wav: 22 segments → 82 clips
+- downloads\audio\494019.wav: 13 segments → 19 clips
+- downloads\audio\520199.wav: 3 segments → 3 clips
+- downloads\audio\522951.wav: 14 segments → 36 clips
+- downloads\audio\523045.wav: 7 segments → 23 clips
+- downloads\audio\526266.wav: 9 segments → 22 clips
+- downloads\audio\537776.wav: 5 segments → 12 clips
+- downloads\audio\537983.wav: 6 segments → 8 clips
+- downloads\audio\542785.wav: 19 segments → 34 clips
+- downloads\audio\583334.wav: 21 segments → 48 clips
+- downloads\audio\583533.wav: 28 segments → 77 clips
+- downloads\audio\583544.wav: 5 segments → 11 clips
+- downloads\audio\583552.wav: 24 segments → 33 clips
+- downloads\audio\583991.wav: 28 segments → 53 clips
+- downloads\audio\584003.wav: 39 segments → 87 clips
+- downloads\audio\615319.wav: 10 segments → 24 clips
+- downloads\audio\615351.wav: 4 segments → 10 clips
+- downloads\audio\629862.wav: 7 segments → 10 clips
+- downloads\audio\629868.wav: 16 segments → 29 clips
+- downloads\audio\629904.wav: 7 segments → 13 clips
+- downloads\audio\630221.wav: 10 segments → 22 clips
+- downloads\audio\630926.wav: 26 segments → 85 clips
+- downloads\audio\635909.wav: 19 segments → 37 clips
+- downloads\audio\644742.wav: 13 segments → 15 clips
+- downloads\audio\645534.wav: 11 segments → 23 clips
+- downloads\audio\661461.wav: 24 segments → 127 clips
+- downloads\audio\661767.wav: 33 segments → 57 clips
+- downloads\audio\661889.wav: 18 segments → 37 clips
+- downloads\audio\663529.wav: 10 segments → 37 clips
+- downloads\audio\738845.wav: 28 segments → 47 clips
+- downloads\audio\739630.wav: 32 segments → 88 clips
+- downloads\audio\753435.wav: 17 segments → 53 clips
+- downloads\audio\754618.wav: 5 segments → 8 clips
+- downloads\audio\767685.wav: 18 segments → 32 clips
+- downloads\audio\767869.wav: 17 segments → 29 clips
+- downloads\audio\781184.wav: 21 segments → 32 clips
+- downloads\audio\781268.wav: 23 segments → 72 clips
+- downloads\audio\783966.wav: 24 segments → 57 clips
+- downloads\audio\798121.wav: 12 segments → 39 clips
+- downloads\audio\825727.wav: 12 segments → 34 clips
+- downloads\audio\825780.wav: 3 segments → 8 clips
+- downloads\audio\840781.wav: 38 segments → 90 clips
+- downloads\audio\840793.wav: 35 segments → 117 clips
+- downloads\audio\856801.wav: 23 segments → 58 clips
+- downloads\audio\857737.wav: 20 segments → 48 clips
+- downloads\audio\886193.wav: 22 segments → 43 clips
+- downloads\audio\888331.wav: 53 segments → 141 clips
+- downloads\audio\977253.wav: 28 segments → 62 clips
+- downloads\audio\978393.wav: 32 segments → 61 clips
+- downloads\audio\978484.wav: 54 segments → 155 clips
+- downloads\audio\979497.wav: 20 segments → 50 clips
+- downloads\audio\988596.wav: 6 segments → 7 clips
+- downloads\audio\989901.wav: 53 segments → 130 clips
+- downloads\audio\990175.wav: 8 segments → 29 clips
+- downloads\audio\990783.wav: 47 segments → 183 clips

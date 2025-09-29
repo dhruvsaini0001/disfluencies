@@ -1,0 +1,44 @@
+# Audio files - too large for git
+*.wav
+*.mp3
+*.mp4
+*.avi
+*.mov
+*.flac
+*.aac
+
+# Large data directories
+downloads/audio/
+downloads/metadata/
+downloads/transcriptions/
+downloads/transcriptions_converted/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Results and temporary files
+results/audio_segments/
+example_output/audio_segments/
+
+# Log files
+*.log
+logs/
+results/logs/
+example_output/logs/

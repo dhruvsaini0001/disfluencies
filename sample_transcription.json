@@ -1,0 +1,23 @@
+[
+  {
+    "recording_id": "sample_hindi_001",
+    "segment_id": "seg_001",
+    "start_time": 0.0,
+    "end_time": 3.5,
+    "text": "नमस्ते मैं मैं आपसे बात करना चाहता हूँ"
+  },
+  {
+    "recording_id": "sample_hindi_001",
+    "segment_id": "seg_002",
+    "start_time": 3.5,
+    "end_time": 7.2,
+    "text": "उम् ये बहुत अच्छ्छ्छा काम है जो आप कर रहे हैं"
+  },
+  {
+    "recording_id": "sample_hindi_001",
+    "segment_id": "seg_003",
+    "start_time": 7.2,
+    "end_time": 10.8,
+    "text": "हम्म्म वो वो भी ठीक है लेकिन हमें और भी चाहिए"
+  }
+]
